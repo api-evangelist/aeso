@@ -111,7 +111,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Aeso Agentic Access](https://apis.io/agentic-access/aeso/aeso-agentic-access/)
+- [AESO Agentic Access](https://apis.io/agentic-access/aeso/aeso-agentic-access/)
 
 #### Collections (14)
 
@@ -136,33 +136,45 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Aeso Actualforecast Api V1 Overlay](https://apis.io/overlays/aeso/aeso-actualforecast-api-v1-overlay/)
-- [Aeso Aiesgencapacity Api V1 Overlay](https://apis.io/overlays/aeso/aeso-aiesgencapacity-api-v1-overlay/)
-- [Aeso Assetlist Api V1 Overlay](https://apis.io/overlays/aeso/aeso-assetlist-api-v1-overlay/)
-- [Aeso Currentsupplydemand Api V1 Overlay](https://apis.io/overlays/aeso/aeso-currentsupplydemand-api-v1-overlay/)
-- [Aeso Currentsupplydemand Api V2 Overlay](https://apis.io/overlays/aeso/aeso-currentsupplydemand-api-v2-overlay/)
-- [Aeso Energymeritorder Api V1 Overlay](https://apis.io/overlays/aeso/aeso-energymeritorder-api-v1-overlay/)
-- [Aeso Itc Api V1 Overlay](https://apis.io/overlays/aeso/aeso-itc-api-v1-overlay/)
-- [Aeso Loadoutageforecast Api V1 Overlay](https://apis.io/overlays/aeso/aeso-loadoutageforecast-api-v1-overlay/)
-- [Aeso Meteredvolume Api V1 Overlay](https://apis.io/overlays/aeso/aeso-meteredvolume-api-v1-overlay/)
-- [Aeso Operatingreserveoffercontrol Api V1 Overlay](https://apis.io/overlays/aeso/aeso-operatingreserveoffercontrol-api-v1-overlay/)
-- [Aeso Poolparticipant Api V1 Overlay](https://apis.io/overlays/aeso/aeso-poolparticipant-api-v1-overlay/)
-- [Aeso Poolprice Api V1 1 Overlay](https://apis.io/overlays/aeso/aeso-poolprice-api-v1-1-overlay/)
-- [Aeso Systemmarginalprice Api V1 1 Overlay](https://apis.io/overlays/aeso/aeso-systemmarginalprice-api-v1-1-overlay/)
-- [Aeso Unitcommitmentdata Api V2 Overlay](https://apis.io/overlays/aeso/aeso-unitcommitmentdata-api-v2-overlay/)
+- [AESO Actualforecast Api V1 Overlay](https://apis.io/overlays/aeso/aeso-actualforecast-api-v1-overlay/)
+- [AESO Aiesgencapacity Api V1 Overlay](https://apis.io/overlays/aeso/aeso-aiesgencapacity-api-v1-overlay/)
+- [AESO Assetlist Api V1 Overlay](https://apis.io/overlays/aeso/aeso-assetlist-api-v1-overlay/)
+- [AESO Currentsupplydemand Api V1 Overlay](https://apis.io/overlays/aeso/aeso-currentsupplydemand-api-v1-overlay/)
+- [AESO Currentsupplydemand Api V2 Overlay](https://apis.io/overlays/aeso/aeso-currentsupplydemand-api-v2-overlay/)
+- [AESO Energymeritorder Api V1 Overlay](https://apis.io/overlays/aeso/aeso-energymeritorder-api-v1-overlay/)
+- [AESO Itc Api V1 Overlay](https://apis.io/overlays/aeso/aeso-itc-api-v1-overlay/)
+- [AESO Loadoutageforecast Api V1 Overlay](https://apis.io/overlays/aeso/aeso-loadoutageforecast-api-v1-overlay/)
+- [AESO Meteredvolume Api V1 Overlay](https://apis.io/overlays/aeso/aeso-meteredvolume-api-v1-overlay/)
+- [AESO Operatingreserveoffercontrol Api V1 Overlay](https://apis.io/overlays/aeso/aeso-operatingreserveoffercontrol-api-v1-overlay/)
+- [AESO Poolparticipant Api V1 Overlay](https://apis.io/overlays/aeso/aeso-poolparticipant-api-v1-overlay/)
+- [AESO Poolprice Api V1 1 Overlay](https://apis.io/overlays/aeso/aeso-poolprice-api-v1-1-overlay/)
+- [AESO Systemmarginalprice Api V1 1 Overlay](https://apis.io/overlays/aeso/aeso-systemmarginalprice-api-v1-1-overlay/)
+- [AESO Unitcommitmentdata Api V2 Overlay](https://apis.io/overlays/aeso/aeso-unitcommitmentdata-api-v2-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [AESO API Rules](https://apis.io/rules/aeso/aeso-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aeso Authentication](https://apis.io/security/aeso/aeso-authentication/)
-- [Aeso Domain Security](https://apis.io/security/aeso/aeso-domain-security/)
+- [AESO Authentication](https://apis.io/security/aeso/aeso-authentication/)
+- [AESO Domain Security](https://apis.io/security/aeso/aeso-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aeso Plans](https://apis.io/plans/aeso/aeso-plans/)
+- [AESO Plans](https://apis.io/plans/aeso/aeso-plans/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [AESO Finops](https://apis.io/finops/aeso/aeso-finops/)
 
 ## Where to find this API
 
@@ -180,18 +192,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 43.3** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 16.3 |
-| Contract governance | 4.5 |
-| Operational transparency | 15.8 |
+| Contract governance | 18.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 65.8 |
+| Access clarity | 63.8 |
 
-**Agent readiness 28.3** — agent-aware
+**Agent readiness 27.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -216,8 +228,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 27.0** — Energy & Utilities
+**Regulatory alignment 22.1** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aeso/](https://apis.io/providers/aeso/).
 
