@@ -86,8 +86,8 @@ Everything profiled for AESO is published on APIs.io rather than in this reposit
 - [AESO Outage API](https://apis.io/apis/aeso/aeso-outage-api/) — The Outage API from AESO — 1 operation(s) for outage.
 - [AESO Poolparticipantlist API](https://apis.io/apis/aeso/aeso-poolparticipantlist-api/) — The Poolparticipantlist API from AESO — 1 operation(s) for poolparticipantlist.
 - [AESO Unit Commitment API](https://apis.io/apis/aeso/aeso-unitcommitment-api/) — The UnitCommitment API from AESO — 1 operation(s) for unitcommitment.
-- [AESO Asset List API](https://apis.io/apis/aeso/aeso-asset-list-api/) — The Asset List API from AESO — 1 operation(s) for asset list.
-- [AESO Price API](https://apis.io/apis/aeso/aeso-price-api/) — The Price API from AESO — 3 operation(s) for price.
+- [AESO Asset List API](https://apis.io/apis/aeso/aeso-asset-list-api/) — The Asset List API from AESO, for asset list.
+- [AESO Price API](https://apis.io/apis/aeso/aeso-price-api/) — The Price API from AESO, for price.
 
 ### Published properties
 
