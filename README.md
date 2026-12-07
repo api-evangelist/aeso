@@ -85,9 +85,9 @@ Everything profiled for AESO is published on APIs.io rather than in this reposit
 - [AESO Operating Reserve Offer Control API](https://apis.io/apis/aeso/aeso-operatingreserveoffercontrol-api/) — The OperatingReserveOfferControl API from AESO — 1 operation(s) for operatingreserveoffercontrol.
 - [AESO Outage API](https://apis.io/apis/aeso/aeso-outage-api/) — The Outage API from AESO — 1 operation(s) for outage.
 - [AESO Poolparticipantlist API](https://apis.io/apis/aeso/aeso-poolparticipantlist-api/) — The Poolparticipantlist API from AESO — 1 operation(s) for poolparticipantlist.
-- [AESO Price API](https://apis.io/apis/aeso/aeso-price-api/) — The Price API from AESO — 3 operation(s) for price.
 - [AESO Unit Commitment API](https://apis.io/apis/aeso/aeso-unitcommitment-api/) — The UnitCommitment API from AESO — 1 operation(s) for unitcommitment.
 - [AESO Asset List API](https://apis.io/apis/aeso/aeso-asset-list-api/) — The Asset List API from AESO — 1 operation(s) for asset list.
+- [AESO Price API](https://apis.io/apis/aeso/aeso-price-api/) — The Price API from AESO — 3 operation(s) for price.
 
 ### Published properties
 
@@ -112,6 +112,32 @@ Model Context Protocol servers that expose the API to agents.
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [AESO Agentic Access](https://apis.io/agentic-access/aeso/aeso-agentic-access/)
+
+#### JSON Schema (15)
+
+The data models the API reads and writes.
+
+- [ActualForecastAILReport](https://apis.io/schemas/aeso/aeso-actual-forecast-ailreport/)
+- [AIESReportVO](https://apis.io/schemas/aeso/aeso-aiesreport-vo/)
+- [AssetListVO](https://apis.io/schemas/aeso/aeso-asset-list-vo/)
+- [CSDAssetGenerationReport](https://apis.io/schemas/aeso/aeso-csdasset-generation-report/)
+- [CSDSummaryDataVOv2](https://apis.io/schemas/aeso/aeso-csdsummary-data-vov2/)
+- [EnergyMeritOrderReport](https://apis.io/schemas/aeso/aeso-energy-merit-order-report/)
+- [InterchangeReport](https://apis.io/schemas/aeso/aeso-interchange-report/)
+- [LoadOutageVO](https://apis.io/schemas/aeso/aeso-load-outage-vo/)
+- [MarketPriceDemandDataReport](https://apis.io/schemas/aeso/aeso-market-price-demand-data-report/)
+- [MeteredVolumeReport](https://apis.io/schemas/aeso/aeso-metered-volume-report/)
+- [OperatingReserveOfferControlReport](https://apis.io/schemas/aeso/aeso-operating-reserve-offer-control-report/)
+- [OutagesReport](https://apis.io/schemas/aeso/aeso-outages-report/)
+- [PoolParticipantVO](https://apis.io/schemas/aeso/aeso-pool-participant-vo/)
+- [SystemMarginalPriceDataReport](https://apis.io/schemas/aeso/aeso-system-marginal-price-data-report/)
+- [UnitCommitmentDataV2Report](https://apis.io/schemas/aeso/aeso-unit-commitment-data-v2-report/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Aeso Context](https://apis.io/jsonld/aeso/aeso-context/)
 
 #### Collections (14)
 
@@ -164,11 +190,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [AESO Authentication](https://apis.io/security/aeso/aeso-authentication/)
 - [AESO Domain Security](https://apis.io/security/aeso/aeso-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [AESO Plans](https://apis.io/plans/aeso/aeso-plans/)
+- [AESO Plans Pricing](https://apis.io/plans/aeso/aeso-plans-pricing/)
 
 #### FinOps (1)
 
@@ -192,18 +219,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.3** — developing · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 43.0** — developing · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 78.6 |
 | Contract quality | 16.3 |
-| Contract governance | 18.2 |
-| Operational transparency | 14.3 |
+| Contract governance | 4.5 |
+| Operational transparency | 15.8 |
 | Developer ergonomics | 66.1 |
-| Access clarity | 63.8 |
+| Access clarity | 65.8 |
 
-**Agent readiness 27.7** — agent-aware
+**Agent readiness 28.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -228,12 +255,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 22.1** — Energy & Utilities
+**Regulatory alignment 27.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aeso/](https://apis.io/providers/aeso/).
 
